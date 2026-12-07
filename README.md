@@ -38,6 +38,13 @@ Proyecto base de automatización de pruebas End-to-End (E2E) desarrollado con Pl
 
   npx playwright test --headed
 
-## Sanity Test desarrollado
+## Pruebas implementadas
 
-El archivo `tests/sanity.spec.ts` contiene una prueba inicial que navega hacia la URL base configurada (`https://www.saucedemo.com`), verifica mediante una assertion que el título de la página sea Swag Labs y comprueba que el botón Login se encuentre visible en pantalla.
+1. Sanity Test desarrollado `tests/sanity.spec.ts`
+
+El archivo `tests/sanity.spec.ts` contiene una prueba inicial que navega hacia la URL base configurada (`https://www.saucedemo.com`), verifica mediante una assertion que el título de la página sea Swag Labs y comprueba que el botón Login se encuentre visible en pantalla.### 2. Suite Funcional (`tests/functional.spec.ts`)
+
+2. Suite Funcional (`tests/functional.spec.ts`)
+- Smoke Test de pantalla inicial: Comprueba que los campos Username, Password y el botón Login estén visibles al cargar la página.
+- Login exitoso: Completa el formulario con credenciales válidas, ejecuta el inicio de sesión y valida la redirección a /inventory.html junto con la visualización del título Products.
+- Validación negativa de login: Intenta iniciar sesión con credenciales incorrectas y verifica la aparición del mensaje de error correspondiente.
